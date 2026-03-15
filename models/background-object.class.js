@@ -1,3 +1,3 @@
-export class BackgroundObjects{
-    
+export class BackgroundObject extends MoveableObject {
+
 }

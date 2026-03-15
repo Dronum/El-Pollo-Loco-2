@@ -1,3 +1,3 @@
-export class Character{
-    
+export class Character extends MoveableObject {
+
 }
